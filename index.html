@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para o amor da minha vida ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="hearts"></div>
+
+    <main>
+
+        <div class="heart">
+            ❤
+        </div>
+
+        <h1>
+            Para o amor da <br>
+            minha vida!
+        </h1>
+
+        <p class="date">
+
+            📅 Juntos desde
+
+            <strong>2 de Maio de 2026</strong>
+
+        </p>
+
+        <section class="counter">
+
+            <div class="card">
+
+                <span id="months">0</span>
+
+                <small>MESES</small>
+
+            </div>
+
+            <div class="card">
+
+                <span id="days">0</span>
+
+                <small>DIAS</small>
+
+            </div>
+
+        </section>
+
+        <p class="quote">
+
+            "Cada segundo ao seu lado faz minha vida mais feliz."
+
+        </p>
+
+
+        <!-- ===================================================== -->
+        <!-- NOSSA MÚSICA -->
+        <!-- ===================================================== -->
+
+        <section class="music-section">
+
+            <span class="music-icon">🎵</span>
+
+            <h2>Nossa Música</h2>
+
+            <p class="music-subtitle">
+                Porque toda história de amor merece uma trilha sonora.
+            </p>
+
+            <div class="spotify-card">
+
+                <!--
+        ========================================
+
+        COLOQUE A CAPA DA MÚSICA
+
+        Exemplo:
+
+        assets/capa.jpg
+
+        ========================================
+        -->
+
+                <img src="assets/novocaine.jpeg" class="album-cover">
+
+                <div class="music-content">
+
+                    <h3>Novocaine</h3>
+
+                    <p>Shiloh Dynasty</p>
+
+                    <div class="equalizer">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="progress-bar"></div>
+
+                    </div>
+
+                    <div class="controls">
+
+                        <button>⏮</button>
+
+                        <button id="playMusic" class="play">
+                            ▶
+                        </button>
+
+                        <button>⏭</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--
+
+    ========================================
+
+    COLOQUE SUA MÚSICA AQUI
+
+    assets/musica.mp3
+
+    ========================================
+
+    -->
+
+            <audio id="music">
+
+                <source src="assets/shiloh Dynasty- Novocaine (slowed + reverb).mp3">
+
+            </audio>
+
+        </section>
+
+        <section class="letter-section">
+
+            <span class="letter-icon">💌</span>
+
+            <h2>Uma Carta Para Você</h2>
+
+            <p class="letter-subtitle">
+                Tem uma cartinha esperando por você...
+            </p>
+
+            <div class="envelope-card" id="openLetter">
+
+                <div class="envelope">
+
+                    ✉️
+
+                </div>
+
+                <p>Toque para abrir</p>
+
+            </div>
+
+            <div class="letter-paper" id="letterPaper">
+
+                <p id="typingText"></p>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- NOSSOS MOMENTOS -->
+        <!-- ===================================================== -->
+
+        <section class="gallery-section">
+
+            <span class="gallery-icon">📸</span>
+
+            <h2>Nossos Momentos</h2>
+
+            <p class="gallery-subtitle">
+                Cada foto guarda um pedacinho da nossa história.
+            </p>
+
+            <div class="gallery-card">
+
+                <button class="gallery-btn prev">&#10094;</button>
+
+                <div class="gallery-content">
+
+                    <!--
+            ====================================
+
+            COLOQUE SUAS FOTOS AQUI
+
+            Basta trocar o src.
+
+            assets/foto1.jpg
+            assets/foto2.jpg
+            assets/foto3.jpg
+            assets/foto4.jpg
+
+            ====================================
+            -->
+
+                    <img id="galleryImage" src="assets/primeira.jpeg" alt="Nossa foto">
+
+                    <h3 id="galleryTitle">
+                        Primeira foto que voce tirou no meu celular <br> ❤️
+                    </h3>
+
+                </div>
+
+                <button class="gallery-btn next">&#10095;</button>
+
+            </div>
+
+            <div class="gallery-dots">
+
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
